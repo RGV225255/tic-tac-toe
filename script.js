@@ -33,6 +33,7 @@ function mark(id){
         alert("Please restart the game")
     }
 }
+alert("don't double click on the cells....... if you are clicking on the cells rapidly it may change to another one");
 
 
 function checkWinner(){
