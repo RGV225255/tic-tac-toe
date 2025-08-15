@@ -1,0 +1,101 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-image: url(bg.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#main {
+  text-align: center;
+  justify-content: center;
+
+}
+
+#board {
+  display: inline-block;
+  margin-top: 40px;
+  
+}
+h1 {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #3005ec, #06f31a);
+  background-clip: text;
+  color: transparent;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3px;
+  margin: 0 auto;
+  padding-top: 50%;
+  max-width: 600px;
+}
+
+.cell {
+  width: 200px;
+  height: 200px;
+  border: 2px solid #000;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+  cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.cell:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+#reset-button {
+  margin-top: 20px;
+}
+.cell.x {
+  color: blue;
+}
+
+.cell.o {
+  color: red;
+}   
+#reset-button {
+  width: 300px;
+  height: 100px;
+  font-family: Arial, sans-serif;
+  font-weight: 800;
+  
+  padding: 10px 20px;
+  font-size: 30px;
+  background-color: #06f31a;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+@media (max-width: 700px) {
+  #board {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 100%;
+    padding-top: 30%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .cell {
+    width: 120px;
+    height: 120px;
+    font-size: 50px;
+  }
+  
+  h1 {
+    font-size: 24px;
+  }
+  
+  #reset-button {
+    padding: 8px 16px;
+    font-size: fit-content;
+  }
+}
